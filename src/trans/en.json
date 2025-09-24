@@ -1,0 +1,162 @@
+{
+  "Home": {
+    "hero": {
+      "line1": "To create a better future",
+      "line2": "for people"
+    },
+    "events": {
+      "title": "News & Events",
+      "header1":"ABC Holding opens its first showroom in India before inaugurating its electric vehicle plant.",
+      "header2":"ABC Holding Indonesia is set to expand its dealership network to 85 showrooms across the country.",
+      "header3":"ABC Holding becomes a member of the Association of Indonesia Automotive Industries."
+    },
+    "sliders":{
+      "value1": "Content",
+      "value2": "Culture",
+      "value3": "Connection",
+      "value4": "Innovation",
+      "value5": "Integration",
+      "value6": "Intelligence",
+      "value7": "Brands",
+      "value8": "Platforms",
+      "value9": "Experience",
+      "content1": "We are the creators behind the stories that move the world. We craft immersive experiences and compelling content that captivates global audiences and defines the future of storytelling.",
+      "content2": "We are at the forefront of technological advancement, driving progress and shaping the future.",
+      "content3": "We bridge the gap between products and people. Building and operating retail brands and platforms that deliver exceptional value and a superior customer journey."
+    },
+    "entertainment": "Entertainment",
+    "technology": "Technology",
+    "retail": "Retail",
+    "pioneering": "Pioneering",
+    "spirit": "Spirit",
+    "slide_description": "ABC Holding unites the most talented Vietnamese and international experts who embody intelligence and discipline, creativity and resolve, love for their country and cultural pride, generosity, goodwill, and a strong work ethic.",
+    "slide_to_view": "Slide To View",
+    "title": "Home - ABC Corporation",
+    "description": "To create a better life for people",
+    
+    "copyright": "Copyright ABC Holding 2025",
+    "connect": "Connect with us:",
+
+    "home":"Home",
+    "business": "Business",
+    "news": "News",
+    "about": "About",
+    "contact": "Contact",
+    "privacy":"Privacy Policy",
+    "about_content":"ABC Holding gathers the finest Vietnamese and global professionals who showcase intellect and discipline, skill and determination, national pride and cultural heritage, altruism, positive intentions, and a dedicated work ethic.",
+
+    "headquarter": "Headquarters",
+    "address": "Address",
+    "phone":"Phone",
+
+    "address_detail": "112 Hoang Dieu St., Ward 13, District 4, Ho Chi Minh City"
+  },
+
+  "Business": {
+    "header1": "Crafting stories captivate Vietnam",
+    "header2": "Intelligent solutions for digital future",
+    "header3": "Retail Excellence Connects Communities",
+
+    "title1": "We bring Vietnamese creativity to the world stage through exceptional filmmaking and cutting-edge production services.",
+    "title2": "We harness AI innovation to transform media, education, and social media management with technology that understands Vietnamese culture and global ambitions.",
+    "title3": "We build bridges between Vietnamese consumers and premium products through thoughtful curation, exceptional service, and deep understanding of local preferences.",
+    
+    "award": "Awards & Recognition",
+    "summary": "Our dedication to cinematic excellence has earned recognition from prestigious film festivals and industry organizations across Vietnam and beyond.",
+    "slideheader": "Where Vietnamese Talent Meets Global Standards",
+    "slidetotal": "Our passionate team combines local cultural insight with world-class technical expertise to create films that compete on the global stage.",
+    "memberheader": "Leading the Vietnam Cinema Market",
+    "membertitle": "We're driving Vietnam's entertainment industry forward through bold creative vision, technical innovation, and deep understanding of audience preferences.",
+    "innovation": "AI Innovation & Recognition",
+    "aicontent": "Our cutting-edge AI solutions have earned trust from leading Vietnamese businesses.",
+    "innotitle1": "Cinema AI",
+    "innotitle2": "Dong Son AI",
+    "innotitle3": "Movest",
+    "innocontent11": "Advanced AI movie and music",
+    "innocontent12": "production studio.",
+    "innocontent21": "Vietnamese AI,",
+    "innocontent22": "Superior Intelligence.",
+    "innocontent31": "Crowdfunding for",
+    "innocontent32": "movie industry.",
+    "globaltech": "Where Vietnamese Innovation Meets Global Technology",
+    "globaltechcontent": "Our talented engineers and AI specialists combine deep local market knowledge with world-class technical expertise to deliver solutions that truly serve Vietnam.",
+    "content1": "AI for K12 Education",
+    "content2": "Run to Earn Blockchain App",
+    "content3": "Internal Team Training Platform",
+    "content4": "Comic & Community",
+    "content5": "Social Media Manager for Creators and Marketing Teams",
+    "techmemberheader": "Leading Vietnam's AI Transformation",
+    "techmembercontent": "We're pioneering AI applications for media, education, and social platforms that respect Vietnamese values while embracing technological advancement.",
+    "techcompheader": "Member companies",
+    "techcompcontent": "Discover our diverse portfolio of member companies that drive innovation and excellence across the member sector.",
+    "techcompdesc1": "Vietnamese AI, Global Impact.",
+    "techcompdesc2": "All-in-One Social Media Manager for Creators and Marketing Teams.",
+    "trust": "Trust & Community Impact",
+    "trustsum": "Our commitment to quality and community has earned loyal customers and recognition as a trusted retail partner across Vietnam's diverse markets.",
+    "valuetitle": "Where Vietnamese Values Meet Global Quality",
+    "valuecontent": "Our experienced team combines intimate knowledge of local consumer preferences with access to the world's finest products and retail innovations.",
+    "evolution_header": "Leading Vietnam's Retail Evolution",
+    "evolution_title": "We're transforming Vietnamese retail through premium curation, community-focused service, and sustainable practices that benefit customers and neighborhoods alike.",
+    "retail_comp_header": "Member companies",
+    "retail_comp_content": "Discover our diverse portfolio of member companies that drive innovation and excellence across the member sector.",
+    "retail_comp_data_desc": "Beyond Shopping, Beyond Ordinary.",
+
+    "scroll": "Scroll Down",
+    "detail": "Details",
+    "description": "Within the Entertainment sector, ABC Holding is enhancing its service quality and streamlining operations. These services play a vital role in supporting the development and marketing of ABC Holding's creative and technological offerings.",
+    "mission": {
+      "entertainment": "We are committed to delivering exceptional entertainment experiences that inspire, engage, and enrich the lives of our audience worldwide.",
+      "technology": "We are committed to delivering exceptional entertainment experiences that inspire, engage, and enrich the lives of our audience worldwide.",
+      "retail": "We are committed to delivering exceptional entertainment experiences that inspire, engage, and enrich the lives of our audience worldwide."
+    },
+    "company": "Member companies",
+    "member": "Discover our diverse portfolio of member companies that drive innovation and excellence across the member sector.",
+
+    "amf_ent_desc": "AMF Entertainment stands out as a premier film production company in Vietnam.",
+    "abc_pic_desc": "ABC Pictures is recognized as a leading film production company in Vietnam.",
+    "bau_house_desc": "Bau House Equipment is recognized as a leading film equipment rental company in Vietnam."
+  },
+
+  "About":{
+    "company":"ABC Holding Company (ABC Holding)",
+    "desc1":"As a diversified corporation, ABC Holding concentrates on three main areas:",
+    "desc2":"ABC Holding continues to innovate and shape consumer trends across its sectors, introducing Vietnamese consumers to a modern lifestyle with top-quality products and services. ABC Holding has established itself as a respected and recognized Vietnamese brand, proudly standing among the country's leading private enterprises.",
+    
+    "core":{
+      "1st_value_1": "Human",
+      "1st_value_2": "Resources",
+      "2nd_value_1": "Vision, Missions",
+      "2nd_value_2": "Core Values",
+      "3rd_value_1": "Customer",
+      "3rd_value_2": "Relations",
+      "1st_value_desc": "We invest in our people, fostering a culture of continuous learning and professional development. Our team is our greatest asset, and we provide opportunities for growth, innovation, and leadership.",
+      "2nd_value_desc": "Our vision is to be the leading diversified corporation in Vietnam, driving innovation and sustainable growth. We are committed to excellence, integrity, and creating lasting value for all stakeholders.",
+      "3rd_value_desc": "We prioritize customer satisfaction and build long-term relationships based on trust, quality, and exceptional service. Understanding our customers' needs drives everything we do."
+    },
+
+    "brand":"Member Brands",
+    "brand_detail":"ABC Holding is acknowledged as one of the most vibrant and successful companies in Vietnam, strategically poised for global integration and on par with top regional and international competitors."
+  },
+
+  "News":{
+    "header": "NEWS & EVENTS",
+    "info": "Within the Entertainment sector, ABC Holding is enhancing its service quality and streamlining operations. These services play a vital role in supporting the development and marketing of ABC Holding's creative and technological offerings.",
+
+    "all": "All",
+
+    "news": "Industry News",
+    "title": "ABC HOLDING OPENS ITS FIRST SHOWROOM IN INDIA BEFORE INAUGURATING ITS ELECTRIC VEHICLE PLANT"
+  },
+
+  "Detail":{
+    "share": "Shared: ",
+
+    "other":"Others News"
+  },
+
+  "Global": {
+    "select_language": "Select language",
+    "view_all": "View all",
+    "view_detail":"View detail"
+  }
+}

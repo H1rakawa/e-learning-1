@@ -1,0 +1,161 @@
+{
+  "Home": {
+    "hero": {
+      "line1": "Kiến tạo tương lai tốt đẹp",
+      "line2": "cho người Việt"
+    },
+    "events": {
+      "title": "Tin tức & Sự kiện",
+      "header1": "ABC Holding khai trương phòng trưng bày đầu tiên tại Ấn Độ trước khi khánh thành nhà máy xe điện.",
+      "header2": "ABC Holding Indonesia dự kiến ​​mở rộng mạng lưới đại lý lên 85 phòng trưng bày trên khắp cả nước.",
+      "header3": "ABC Holding trở thành thành viên của Hiệp hội Công nghiệp Ô tô Indonesia."
+    },
+    "sliders":{
+      "value1": "Nội dung",
+      "value2": "Văn hóa",
+      "value3": "Kết nối",
+      "value4": "Đổi mới",
+      "value5": "Hội nhập",
+      "value6": "Trí tuệ",
+      "value7": "Thương hiệu",
+      "value8": "Nền tảng",
+      "value9": "Trải nghiệm",
+      "content1": "Chúng tôi là những người sáng tạo đằng sau những câu chuyện lay động thế giới. Chúng tôi tạo ra những trải nghiệm nhập vai và nội dung hấp dẫn, thu hút khán giả toàn cầu và định hình tương lai của ngành kể chuyện.",
+      "content2": "Chúng tôi đi đầu trong tiến bộ công nghệ, thúc đẩy sự tiến bộ và định hình tương lai.",
+      "content3": "Chúng tôi thu hẹp khoảng cách giữa sản phẩm và con người. Xây dựng và vận hành các thương hiệu và nền tảng bán lẻ mang lại giá trị vượt trội và trải nghiệm khách hàng vượt trội."
+    },
+    "entertainment": "Giải trí",
+    "technology": "Công nghệ",
+    "retail": "Bán lẻ",
+    "pioneering": "Tinh thần",
+    "spirit": "Tiên phong",
+    "slide_description": "ABC Holding quy tụ những chuyên gia hàng đầu Việt Nam và quốc tế - những người hội tụ đầy đủ trí tuệ và kỷ cương, sáng tạo và quyết đoán, lòng yêu nước và niềm tự hào văn hóa, cùng đức tính rộng lượng, thiện chí và tinh thần lao động bền bỉ.",
+    "slide_to_view": "Vuốt để xem",
+    "title": "Trang chủ - Tập đoàn ABC",
+    "description": "Để tạo ra một cuộc sống tốt đẹp hơn cho người Việt",
+
+    "copyright": "Bản quyền thuộc về ABC Holding 2025",
+    "connect": "Kết nối với chúng tôi: ",
+
+    "home": "Trang chủ",
+    "business": "Kinh doanh",
+    "news": "Tin tức",
+    "about": "Giới thiệu",
+    "contact": "Liên hệ",
+    "privacy":"Chính sách bảo mật",
+    "about_content":"ABC Holding quy tụ những chuyên gia hàng đầu Việt Nam và quốc tế, những người thể hiện trí tuệ và tính kỷ luật, kỹ năng và quyết tâm, lòng tự hào dân tộc và di sản văn hóa, lòng vị tha, ý định tích cực và đạo đức nghề nghiệp tận tụy.",
+
+    "headquarter":"Trụ sở chính",
+    "address":"Địa chỉ",
+    "phone":"Số điện thoại",
+
+    "address_detail": "112 Hoàng Diệu, P. 13, Quận 4, TP. HCM"
+  },
+
+  "Business":{
+    "header1": "Chuyện hay say đắm Việt Nam",
+    "header2": "Giải pháp thông minh cho tương lai số",
+    "header3": "Sự xuất sắc trong bán lẻ kết nối cộng đồng",
+
+    "title1": "Chúng tôi đưa sự sáng tạo của Việt Nam ra thế giới thông qua những tác phẩm điện ảnh xuất sắc và dịch vụ sản xuất tiên tiến.",
+    "title2": "Chúng tôi khai thác sức mạnh đổi mới của AI để chuyển đổi truyền thông, giáo dục và quản lý mạng xã hội bằng công nghệ am hiểu văn hóa Việt Nam và khát vọng toàn cầu.",
+    "title3": "Chúng tôi kết nối người tiêu dùng Việt Nam với các sản phẩm cao cấp thông qua sự tuyển chọn tinh tế, dịch vụ xuất sắc và sự thấu hiểu sâu sắc về thị hiếu địa phương.",
+
+    "award": "Giải thưởng & Thành tích",
+    "summary": "Chúng tôi được vinh danh bởi các liên hoan phim và tổ chức điện ảnh uy tín ở Việt Nam và quốc tế.",
+    "slideheader": "Nơi tài năng Việt vươn tầm chuẩn mực quốc tế.",
+    "slidetotal": "Đội ngũ đầy nhiệt huyết của chúng tôi kết hợp sự am hiểu văn hóa địa phương với chuyên môn kỹ thuật đẳng cấp quốc tế để tạo ra những bộ phim có thể cạnh tranh trên sân khấu toàn cầu.",
+    "memberheader": "Dẫn đầu thị trường điện ảnh Việt Nam",
+    "membertitle": "Chúng tôi thúc đẩy ngành giải trí Việt Nam phát triển bằng tầm nhìn sáng tạo táo bạo, đổi mới kỹ thuật và sự am hiểu sâu sắc về thị hiếu khán giả.",
+    "innovation": "Đổi mới & Ghi nhận trong AI",
+    "aicontent": "Các giải pháp AI tiên tiến của chúng tôi đã nhận được sự tin tưởng từ các doanh nghiệp hàng đầu Việt Nam.",
+    "innotitle1": "Cinema AI",
+    "innotitle2": "Đông Sơn AI",
+    "innotitle3": "Movest",
+    "innocontent11": "Studio sản xuất phim",
+    "innocontent12": "và âm nhạc AI tiên tiến.",
+    "innocontent21": "AI Việt Nam,",
+    "innocontent22": "Trí tuệ vượt trội.",
+    "innocontent31": "Gọi vốn cộng đồng",
+    "innocontent32": "cho ngành điện ảnh",
+    "globaltech": "Nơi đổi mới Việt Nam gặp gỡ công nghệ toàn cầu",
+    "globaltechcontent": "Đội ngũ kỹ sư và chuyên gia AI tài năng của chúng tôi kết hợp sự am hiểu sâu sắc về thị trường địa phương với chuyên môn kỹ thuật đẳng cấp quốc tế để mang đến những giải pháp phục vụ thiết thực cho Việt Nam.",
+    "content1": "AI cho giáo dục K12",
+    "content2": "Ứng dụng Blockchain Chạy để Kiếm tiền",
+    "content3": "Nền tảng Đào tạo Nội bộ cho Nhân viên",
+    "content4": "Truyện tranh & Cộng đồng",
+    "content5": "Trình quản lý Mạng xã hội cho Nhà sáng tạo và Nhóm Marketing",
+    "techmemberheader": "Dẫn đầu chuyển đổi AI tại Việt Nam",
+    "techmembercontent": "Chúng tôi tiên phong trong các ứng dụng AI cho truyền thông, giáo dục và nền tảng xã hội, vừa tôn trọng các giá trị Việt Nam vừa đón nhận sự tiến bộ công nghệ.",
+    "techcompheader": "Công ty thành viên",
+    "techcompcontent": "Khám phá danh mục đa dạng các công ty thành viên của chúng tôi, những đơn vị thúc đẩy đổi mới và xuất sắc trong toàn ngành.",
+    "techcompdesc1": "AI Việt Nam, Tầm ảnh hưởng toàn cầu.",
+    "techcompdesc2": "Trình quản lý mạng xã hội tất cả trong một cho Nhà sáng tạo và Nhóm Marketing.",
+    "trust": "Niềm tin & Tác động cộng đồng",
+    "trustsum": "Cam kết về chất lượng và cộng đồng đã giúp chúng tôi có được khách hàng trung thành và được công nhận là đối tác bán lẻ đáng tin cậy trên các thị trường đa dạng của Việt Nam.",
+    "valuetitle": "Nơi giá trị Việt Nam gặp gỡ chất lượng toàn cầu",
+    "valuecontent": "Đội ngũ giàu kinh nghiệm của chúng tôi kết hợp sự am hiểu sâu sắc về thị hiếu người tiêu dùng địa phương với khả năng tiếp cận những sản phẩm tinh túy và đổi mới bán lẻ hàng đầu thế giới.",
+    "evolution_header": "Dẫn đầu sự chuyển mình của ngành bán lẻ Việt Nam",
+    "evolution_title": "Chúng tôi đang đổi mới ngành bán lẻ Việt Nam thông qua tuyển chọn sản phẩm cao cấp, dịch vụ hướng đến cộng đồng và các thực hành bền vững mang lại lợi ích cho cả khách hàng lẫn khu dân cư.",
+    "retail_comp_header": "Công ty thành viên",
+    "retail_comp_content": "Khám phá danh mục đa dạng các công ty thành viên của chúng tôi, những đơn vị thúc đẩy đổi mới và xuất sắc trong toàn ngành.",
+    "retail_comp_data_desc": "Hơn cả mua sắm, hơn cả bình thường",
+
+    "scroll": "Cuộn xuống",
+    "detail": "Chi tiết",
+    "description": "Trong lĩnh vực Giải trí, ABC Holding đang nâng cao chất lượng dịch vụ và tinh giản hoạt động. Những dịch vụ này đóng vai trò quan trọng trong việc hỗ trợ phát triển và tiếp thị các sản phẩm sáng tạo và công nghệ của ABC Holding.",
+
+    "mission":{
+      "entertainment": "Chúng tôi cam kết mang đến những trải nghiệm giải trí đặc biệt, truyền cảm hứng, thu hút và làm phong phú thêm cuộc sống của khán giả trên toàn thế giới.",
+      "technology": "Chúng tôi cam kết mang đến những trải nghiệm giải trí đặc biệt, truyền cảm hứng, thu hút và làm phong phú thêm cuộc sống của khán giả trên toàn thế giới.",
+      "retail": "Chúng tôi cam kết mang đến những trải nghiệm giải trí đặc biệt, truyền cảm hứng, thu hút và làm phong phú thêm cuộc sống của khán giả trên toàn thế giới."
+    },
+    "company": "Công ty thành viên",
+    "member": "Khám phá danh mục đa dạng các công ty thành viên thúc đẩy sự đổi mới và xuất sắc trên toàn bộ khu vực thành viên.",
+
+    "amf_ent_desc": "AMF Entertainment nổi bật là công ty sản xuất phim hàng đầu tại Việt Nam.",
+    "abc_pic_desc": "ABC Pictures được công nhận là công ty sản xuất phim hàng đầu tại Việt Nam.",
+    "bau_house_desc": "Bau House Equipment được công nhận là công ty cho thuê thiết bị quay phim hàng đầu tại Việt Nam."
+  },
+
+  "About":{
+    "company": "Công ty ABC Holding (ABC Holding)",
+    "desc1": "Là một tập đoàn đa ngành, ABC Holding tập trung vào ba lĩnh vực chính:",
+    "desc2": "ABC Holding không ngừng đổi mới và định hình xu hướng tiêu dùng trong mọi lĩnh vực, mang đến cho người tiêu dùng Việt Nam một phong cách sống hiện đại với những sản phẩm và dịch vụ chất lượng hàng đầu. ABC Holding đã khẳng định vị thế là một thương hiệu Việt Nam uy tín và được công nhận, tự hào là một trong những doanh nghiệp tư nhân hàng đầu cả nước.",
+    "core":{
+      "1st_value_1": "Nhân",
+      "1st_value_2": "Lực",
+      "2nd_value_1": "Tầm nhìn, Sứ mệnh",
+      "2nd_value_2": "Giá trị cốt lõi",
+      "3rd_value_1": "Quan hệ",
+      "3rd_value_2": "Khách hàng",
+      "1st_value_desc": "Chúng tôi đầu tư vào con người, nuôi dưỡng văn hóa học tập liên tục và phát triển chuyên môn. Đội ngũ là tài sản lớn nhất của chúng tôi, và chúng tôi mang đến cơ hội phát triển, đổi mới và lãnh đạo.",
+      "2nd_value_desc": "Tầm nhìn của chúng tôi là trở thành tập đoàn đa ngành hàng đầu tại Việt Nam, thúc đẩy đổi mới và tăng trưởng bền vững. Chúng tôi cam kết mang đến sự xuất sắc, chính trực và tạo ra giá trị lâu dài cho tất cả các bên liên quan.",
+      "3rd_value_desc": "Chúng tôi ưu tiên sự hài lòng của khách hàng và xây dựng mối quan hệ lâu dài dựa trên niềm tin, chất lượng và dịch vụ xuất sắc. Thấu hiểu nhu cầu của khách hàng là động lực cho mọi hoạt động của chúng tôi."
+    },
+
+    "brand":"Thương Hiệu Thành Viên",
+    "brand_detail":"ABC Holding được công nhận là một trong những công ty năng động và thành công nhất tại Việt Nam, có vị thế chiến lược trong hội nhập toàn cầu và ngang hàng với các đối thủ cạnh tranh hàng đầu trong khu vực và quốc tế."
+  },
+
+  "News":{
+    "header":"TIN TỨC & SỰ KIỆN",
+    "info": "Trong lĩnh vực Giải trí, ABC Holding đang nâng cao chất lượng dịch vụ và tinh giản hoạt động. Những dịch vụ này đóng vai trò quan trọng trong việc hỗ trợ phát triển và tiếp thị các sản phẩm sáng tạo và công nghệ của ABC Holding.",
+
+    "all":"Tất cả",
+
+    "news":"Tin tức ngành",
+    "title":"ABC HOLDING KHAI TRƯƠNG PHÒNG TRƯNG BÀY ĐẦU TIÊN TẠI ẤN ĐỘ TRƯỚC KHI KHÁNH THÀNH NHÀ MÁY SẢN XUẤT XE ĐIỆN"
+  },
+
+  "Detail":{
+    "share": "Chia sẻ: ",
+    "other":"Tin tức khác"
+  },
+
+  "Global": {
+    "select_language": "Chọn ngôn ngữ",
+    "view_all": "Xem tất cả",
+    "view_detail":"Xem chi tiết"
+  }
+}
